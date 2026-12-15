@@ -1,0 +1,699 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/sriva/easy-khata-unit-tests[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+[90mstderr[2m | tests/client/pages/UserList.branches.test.jsx[2m > [22m[2mUserList - Branches & Edge Cases[2m > [22m[2mhandles status toggle failure with error toast
+[22m[39m[ERR-CLI-MWXGIK26-2GEA] { response: { data: { message: [32m'Server connection timeout'[39m } } } [90mundefined[39m [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/UserList.branches.test.jsx[2m > [22m[2mUserList - Branches & Edge Cases[2m > [22m[2mhandles delete failure with error toast
+[22m[39m[ERR-CLI-MWXGIKE3-6MEP] {
+  response: { data: { message: [32m'Cannot delete user with active orders'[39m } }
+} [90mundefined[39m [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/UserList.branches.test.jsx[2m > [22m[2mUserList - Branches & Edge Cases[2m > [22m[2mhandles delete failure with error toast
+[22m[39mFailed to send log to server: TypeError: fetch failed
+[90m    at node:internal/deps/undici/undici:15845:13[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+    at sendLogToServer (C:\Users\sriva\easy-khata\client\src\utils\logger.js:21:5) {
+  [cause]: AggregateError: 
+  [90m    at internalConnectMultiple (node:net:1134:18)[39m
+  [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+    code: [32m'ECONNREFUSED'[39m,
+    [errors]: [ [36m[Error][39m, [36m[Error][39m ]
+  }
+}
+
+ [32m✓[39m tests/client/pages/AssignProductsModal.excel.test.jsx [2m([22m[2m15 tests[22m[2m)[22m[33m 3313[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal - Excel & Advanced Edge Cases[2m > [22mhandles Excel upload matching products by name and id, displaying matched and unmatched items [33m 382[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal - Excel & Advanced Edge Cases[2m > [22mcopies unmatched product names to clipboard [33m 365[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal - Excel & Advanced Edge Cases[2m > [22mapplies Excel in merge mode to list without auto-saving immediately [33m 450[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal - Excel & Advanced Edge Cases[2m > [22mapplies Excel in replace mode to list [33m 575[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/UserList.branches.test.jsx[2m > [22m[2mUserList - Branches & Edge Cases[2m > [22m[2mdisplays empty state in login history when no records returned
+[22m[39mFailed to send log to server: TypeError: fetch failed
+[90m    at node:internal/deps/undici/undici:15845:13[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+    at sendLogToServer (C:\Users\sriva\easy-khata\client\src\utils\logger.js:21:5) {
+  [cause]: AggregateError: 
+  [90m    at internalConnectMultiple (node:net:1134:18)[39m
+  [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+    code: [32m'ECONNREFUSED'[39m,
+    [errors]: [ [36m[Error][39m, [36m[Error][39m ]
+  }
+}
+
+[90mstderr[2m | tests/client/pages/CreateBill.test.jsx[2m > [22m[2mCreateBill Page Component[2m > [22m[2madds and removes line item rows
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/pages/CreateBill.features.test.jsx[2m > [22m[2mCreateBill - Additional Features & Edge Cases[2m > [22m[2mdisplays warning when salesperson user has no assigned products
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/pages/CreateBill.test.jsx[2m > [22m[2mCreateBill Page Component[2m > [22m[2mhandles back navigation via handleBackOrCancel
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m tests/client/pages/UserList.test.jsx [2m([22m[2m13 tests[22m[2m)[22m[33m 3958[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22msupports selecting individual shops and select all toggle [33m 476[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22mopens bulk assign modal when bulk assign button is clicked [33m 360[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22mhandles toggling user active/inactive status with confirmation [33m 366[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22mopens login history modal and displays history records [33m 435[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22mvalidates and creates new user in Add User modal [33m 646[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList Component[2m > [22mopens edit modal, validates and updates user [33m 493[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/CreateBill.test.jsx[2m > [22m[2mCreateBill Page Component[2m > [22m[2mContacts Button & Native Contacts Integration[2m > [22m[2mrenders the Contacts button adjacent to customer search input with correct icon and title
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/pages/CreateBill.features.test.jsx[2m > [22m[2mCreateBill - Additional Features & Edge Cases[2m > [22m[2mdisplays warning when admin selects a shop with no assigned products
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/pages/CreateBill.features.test.jsx[2m > [22m[2mCreateBill - Additional Features & Edge Cases[2m > [22m[2minteracts with mobile item row inputs and removal
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/pages/UserList.branches.test.jsx[2m > [22m[2mUserList - Branches & Edge Cases[2m > [22m[2mexercises mobile card buttons: products, orders, history, edit, toggle, delete
+[22m[39mAn update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to UserList inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m tests/client/components/AddProductModal.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[33m 4828[2mms[22m[39m
+   [33m[2m✓[22m[39m Add Product Modal ('Register New Product')[2m > [22mopens modal and displays title, required Product Name, initial variant hint, and buttons [33m 661[2mms[22m[39m
+   [33m[2m✓[22m[39m Add Product Modal ('Register New Product')[2m > [22m'+ Add Variant' adds input, hides empty hint; red ✕ removes row and restores empty hint [33m 425[2mms[22m[39m
+   [33m[2m✓[22m[39m Add Product Modal ('Register New Product')[2m > [22mremoving the middle row of several rows preserves the others [33m 1654[2mms[22m[39m
+   [33m[2m✓[22m[39m Add Product Modal ('Register New Product')[2m > [22mSave calls mutation handler with { name, variants } and Cancel does not save [33m 2083[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/CreateBill.features.test.jsx[2m > [22m[2mCreateBill - Additional Features & Edge Cases[2m > [22m[2mhandles desktop quantity change, product input focus and blur
+[22m[39mAn update to CreateBill inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m tests/client/pages/CreateBill.features.test.jsx [2m([22m[2m15 tests[22m[2m)[22m[33m 4731[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22mopens prompt modal with phone prefilled when typing digits into customer search [33m 749[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22mcreates and auto-selects customer from prompt modal [33m 406[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22mhandles submission error when createBillMutation rejects [33m 376[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22mauto-creates customer from local contact on submission if customer is a contact [33m 393[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22minteracts with mobile item row inputs and removal [33m 337[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill - Additional Features & Edge Cases[2m > [22mhandles deselecting customer, customer search focus/blur, and prompt cancel [33m 602[2mms[22m[39m
+ [32m✓[39m tests/client/pages/UserList.branches.test.jsx [2m([22m[2m16 tests[22m[2m)[22m[33m 6574[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mrenders role badges for finance_admin and flty_admin in table and mobile views [33m 441[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mactivates an inactive shop account with success toast [33m 626[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mhandles status toggle failure with error toast [33m 443[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mhandles delete failure with error toast [33m 392[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mdisplays empty state in login history when no records returned [33m 373[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mvalidates required fields on Add User submission [33m 611[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mvalidates required fields on Edit User submission [33m 513[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mvalidates password length on Edit User when provided [33m 487[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mshows error toast when create user API call fails [33m 591[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mexercises mobile card buttons: products, orders, history, edit, toggle, delete [33m 345[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mhandles pagination when more than 10 users are present [33m 302[2mms[22m[39m
+   [33m[2m✓[22m[39m UserList - Branches & Edge Cases[2m > [22mhandles floating selection bar bulk assign button and clear [33m 661[2mms[22m[39m
+ [32m✓[39m tests/client/pages/CreateBill.test.jsx [2m([22m[2m24 tests[22m[2m)[22m[33m 6128[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22mrenders all core order creation elements and fetches next bill number [33m 631[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22mvalidates missing items when customer is selected but rows are empty [33m 304[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22madds and removes line item rows [33m 349[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22msubmits valid order successfully and navigates to order details [33m 423[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22mContacts Button & Native Contacts Integration[2m > [22mopens PhoneNumberChoiceModal when contact has several phone numbers and creates/selects with chosen phone [33m 413[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateBill Page Component[2m > [22mContacts Button & Native Contacts Integration[2m > [22mhandles picked contact without phone by prompting for phone and handling creation error [33m 335[2mms[22m[39m
+ [32m✓[39m tests/client/pages/products/ProductCardsList.create.test.jsx [2m([22m[2m6 tests[22m[2m)[22m[33m 7726[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mopens modal and displays form fields, variant hint, and cancels cleanly [33m 962[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mvalidates empty name and duplicate name against existing products [33m 1271[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mhandles adding, editing, and removing variant rows [33m 1658[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mhandles image file validation: rejects non-image and oversized files [33m 1133[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mcreates product successfully with name, valid variants (filtering out empties), and closes modal [33m 1827[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Create Product Modal[2m > [22mdisplays server error message when create mutation fails [33m 872[2mms[22m[39m
+ [32m✓[39m tests/client/pages/EditBill.contacts.test.jsx [2m([22m[2m13 tests[22m[2m)[22m[33m 2983[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Contacts Feature[2m > [22mrenders change customer button and switches to search input [33m 411[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Contacts Feature[2m > [22mhandles single contact with multiple phone numbers by opening PhoneNumberChoiceModal and selecting one [33m 387[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Contacts Feature[2m > [22mtriggers contacts picker via dropdown shortcut item [33m 332[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BillDetails.payments.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 2947[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Payments Feature Suite[2m > [22mopens record payment modal and closes with cancel [33m 853[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Payments Feature Suite[2m > [22mvalidates required positive payment amount [33m 324[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Payments Feature Suite[2m > [22mrecords payment successfully and updates state [33m 327[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Payments Feature Suite[2m > [22mhandles error when recording payment fails [33m 345[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BulkAssignProductsModal.excel.test.jsx [2m([22m[2m12 tests[22m[2m)[22m[33m 2431[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal - Excel & Edge Cases[2m > [22mhandles Excel upload matching products by name and id, displaying matched and unmatched items [33m 412[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal - Excel & Edge Cases[2m > [22mcopies unmatched names to clipboard in bulk modal [33m 377[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal - Excel & Edge Cases[2m > [22mapplies Excel in merge mode to selected products [33m 368[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal - Excel & Edge Cases[2m > [22mapplies Excel in replace mode to selected products [33m 392[2mms[22m[39m
+ [32m✓[39m tests/client/pages/EditBill.customerPrompt.test.jsx [2m([22m[2m8 tests[22m[2m)[22m[33m 2602[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Customer Prompt & Line Items[2m > [22mopens prompt modal with phone prefilled when typing digits into customer search [33m 935[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Customer Prompt & Line Items[2m > [22msuccessfully creates and selects new customer from prompt modal [33m 368[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill - Customer Prompt & Line Items[2m > [22mdisplays error message when prompt customer creation fails [33m 368[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BillDetails.draftActions.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 3291[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Draft Actions & Inline Editing Suite[2m > [22mdisables add product button when product description does not match a valid product [33m 692[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Draft Actions & Inline Editing Suite[2m > [22mvalidates rate cannot be less than base rate when adding product [33m 323[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Draft Actions & Inline Editing Suite[2m > [22mvalidates discount cannot exceed rate when adding product [33m 384[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Draft Actions & Inline Editing Suite[2m > [22msuccessfully adds a valid product to draft items [33m 393[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/BillDetails.sharePrint.test.jsx[2m > [22m[2mBillDetails - Navigation, Share, Print & Dropdowns Suite[2m > [22m[2mshares invoice using text fallback when canShare returns false
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/BillDetails.sharePrint.test.jsx[2m > [22m[2mBillDetails - Navigation, Share, Print & Dropdowns Suite[2m > [22m[2mcopies image to clipboard when navigator.share is undefined
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+ [32m✓[39m tests/client/pages/BillDetails.sharePrint.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 2261[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Navigation, Share, Print & Dropdowns Suite[2m > [22mnavigates back using location.state.returnTo [33m 507[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Navigation, Share, Print & Dropdowns Suite[2m > [22mshares invoice using navigator.share with files when supported [33m 336[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails - Navigation, Share, Print & Dropdowns Suite[2m > [22mhandles customer search and select in Draft status [33m 315[2mms[22m[39m
+ [32m✓[39m tests/client/pages/CustomerDetails.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 2316[2mms[22m[39m
+   [33m[2m✓[22m[39m CustomerDetails Page[2m > [22mrenders customer details, stat cards, and order lists [33m 322[2mms[22m[39m
+   [33m[2m✓[22m[39m CustomerDetails Page[2m > [22mopens payment modal and submits a valid payment [33m 633[2mms[22m[39m
+   [33m[2m✓[22m[39m CustomerDetails Page[2m > [22mvalidates that payment amount cannot exceed pending due [33m 318[2mms[22m[39m
+ [32m✓[39m tests/client/pages/EditBill.roles.test.jsx [2m([22m[2m11 tests[22m[2m)[22m[33m 2082[2mms[22m[39m
+ [32m✓[39m tests/client/pages/AssignProductsModal.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 1987[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal Component[2m > [22mrenders loading state initially while fetching assigned products [33m 306[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal Component[2m > [22mfilters products by tabs (Assigned vs Unassigned) [33m 503[2mms[22m[39m
+   [33m[2m✓[22m[39m AssignProductsModal Component[2m > [22msupports Select All Filtered and Deselect All Filtered [33m 357[2mms[22m[39m
+ [32m✓[39m tests/client/pages/products/ProductCardsList.list.test.jsx [2m([22m[2m14 tests[22m[2m)[22m[33m 4808[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mrenders role-specific UI for Admin vs Salesperson [33m 717[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mdisplays empty state when search finds no matches [33m 686[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mtoggles viewMode between Grid and List and persists in localStorage [33m 408[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mfilters products via real-time search input and clears via ✕ button [33m 349[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mfilters products by shop dropdown for Admin [33m 323[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mopens product orders modal, calculates active orders and units sold, and navigates/closes [33m 706[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mopens product orders modal directly when 'ordersFor' URL query parameter is supplied [33m 451[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - List, Search, Filter & Modals[2m > [22mopens image lightbox preview when product image thumbnail is clicked and closes cleanly [33m 306[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BillDetails.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 2777[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails Page Component[2m > [22mnavigates back using history or state when back button is clicked [33m 376[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails Page Component[2m > [22mopens payment modal and validates invalid payment amount [33m 607[2mms[22m[39m
+   [33m[2m✓[22m[39m BillDetails Page Component[2m > [22msubmits payment successfully via billAPI.addPayment [33m 536[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/AuditLogList.test.jsx[2m > [22m[2mAuditLogList Component[2m > [22m[2mhandles Excel export click
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+ [32m✓[39m tests/client/pages/AuditLogList.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 2188[2mms[22m[39m
+   [33m[2m✓[22m[39m AuditLogList Component[2m > [22mrenders error state with retry button when query fails [33m 469[2mms[22m[39m
+   [33m[2m✓[22m[39m AuditLogList Component[2m > [22mfilters via quick filter pills [33m 513[2mms[22m[39m
+   [33m[2m✓[22m[39m AuditLogList Component[2m > [22mtoggles advanced filters drawer and updates dropdown selections [33m 312[2mms[22m[39m
+ [32m✓[39m tests/client/pages/products/ProductCardsList.edit.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 3004[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Edit Product Modal[2m > [22mopens edit modal with pre-populated name, variants, and image preview [33m 1065[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Edit Product Modal[2m > [22mallows updating product name, adding a variant, removing an existing variant, and saves successfully [33m 827[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Edit Product Modal[2m > [22mhandles remove attachment button inside edit modal [33m 412[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Edit Product Modal[2m > [22msupports keyboard accessibility (Enter/Space on product card opens edit modal) [33m 372[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Edit Product Modal[2m > [22mdisplays error toast and error message when update mutation fails [33m 324[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/SalespersonReport.test.jsx
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/SalespersonReport.test.jsx
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+ [32m✓[39m tests/client/pages/SalespersonReport.test.jsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1546[2mms[22m[39m
+   [33m[2m✓[22m[39m SalespersonReport Page[2m > [22mrenders report summary metrics and pending orders table [33m 312[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BulkAssignProductsModal.test.jsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1648[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal Component[2m > [22mselects products, changes assignment mode, and successfully saves [33m 300[2mms[22m[39m
+   [33m[2m✓[22m[39m BulkAssignProductsModal Component[2m > [22msupports Select All Filtered and Deselect All Filtered [33m 337[2mms[22m[39m
+ [32m✓[39m tests/client/pages/CustomerList.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 1593[2mms[22m[39m
+   [33m[2m✓[22m[39m CustomerList Page[2m > [22mrenders the customer list header and customers in table and cards [33m 438[2mms[22m[39m
+   [33m[2m✓[22m[39m CustomerList Page[2m > [22mopens payment modal when clicking Pay button in table or card [33m 314[2mms[22m[39m
+ [32m✓[39m tests/client/pages/RevenueReport.test.jsx [2m([22m[2m7 tests[22m[2m)[22m[33m 1525[2mms[22m[39m
+   [33m[2m✓[22m[39m RevenueReport Page[2m > [22mrenders revenue summary cards and tables properly [33m 581[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BillList.filters.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 1430[2mms[22m[39m
+   [33m[2m✓[22m[39m BillList - Filters, Cancellation & Pagination Suite[2m > [22mtoggles mobile filters view on button click [33m 641[2mms[22m[39m
+ [32m✓[39m tests/client/pages/products/ProductCardsList.delete.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[33m 1591[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Delete Product Flow[2m > [22maborts deletion when user clicks Cancel on window.confirm [33m 806[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Delete Product Flow[2m > [22mdeletes product when user confirms, shows success toast, and closes modal [33m 361[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Delete Product Flow[2m > [22mhandles mutation failure during product deletion gracefully with error toast [33m 420[2mms[22m[39m
+ [32m✓[39m tests/client/pages/BillList.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 1269[2mms[22m[39m
+ [32m✓[39m tests/client/pages/EditBill.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 1359[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill Page Component[2m > [22mrenders edit bill form with pre-populated bill data [33m 462[2mms[22m[39m
+   [33m[2m✓[22m[39m EditBill Page Component[2m > [22madds a new item row and removes it [33m 321[2mms[22m[39m
+ [32m✓[39m tests/client/pages/Settings.test.jsx [2m([22m[2m7 tests[22m[2m)[22m[33m 1290[2mms[22m[39m
+   [33m[2m✓[22m[39m Settings Page[2m > [22mrenders profile settings form with user data populated [33m 304[2mms[22m[39m
+ [32m✓[39m tests/client/pages/CreateCustomer.test.jsx [2m([22m[2m9 tests[22m[2m)[22m[33m 1291[2mms[22m[39m
+   [33m[2m✓[22m[39m CreateCustomer Page[2m > [22mrenders the create customer form fields properly [33m 423[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/products/ProductCardsList.excel.test.jsx[2m > [22m[2mProductCardsList - Excel Export & Import[2m > [22m[2mhandles Excel export successfully
+[22m[39mError: Not implemented: navigation (except hash changes)
+    at module.exports (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (C:\Users\sriva\easy-khata-unit-tests\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:80:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) [90mundefined[39m
+
+ [32m✓[39m tests/client/pages/Login.test.jsx [2m([22m[2m10 tests[22m[2m)[22m[33m 1164[2mms[22m[39m
+   [33m[2m✓[22m[39m Login Page Component[2m > [22mrenders all login elements (logo, phone, otp, remember me, submit) [33m 392[2mms[22m[39m
+[90mstderr[2m | tests/client/pages/products/ProductCardsList.excel.test.jsx[2m > [22m[2mProductCardsList - Excel Export & Import[2m > [22m[2mhandles Excel export error with error toast
+[22m[39m[ERR-CLI-MWXGJFLN-SF2Z] Error: Export failed
+    at [90mC:\Users\sriva\easy-khata-unit-tests\[39mtests\client\pages\products\ProductCardsList.excel.test.jsx:84:50
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:155:11
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:752:26
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1897:20
+    at new Promise (<anonymous>)
+    at runWithTimeout [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1863:10[90m)[39m
+    at runTest [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1574:12[90m)[39m
+    at runSuite [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1729:8[90m)[39m
+    at runSuite [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1729:8[90m)[39m
+    at runFiles [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1787:3[90m)[39m [90mundefined[39m [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/products/ProductCardsList.excel.test.jsx[2m > [22m[2mProductCardsList - Excel Export & Import[2m > [22m[2mhandles Excel export error with error toast
+[22m[39mFailed to send log to server: TypeError: fetch failed
+[90m    at node:internal/deps/undici/undici:15845:13[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+    at sendLogToServer (C:\Users\sriva\easy-khata\client\src\utils\logger.js:21:5) {
+  [cause]: AggregateError: 
+  [90m    at internalConnectMultiple (node:net:1134:18)[39m
+  [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+    code: [32m'ECONNREFUSED'[39m,
+    [errors]: [ [36m[Error][39m, [36m[Error][39m ]
+  }
+}
+
+[90mstderr[2m | tests/client/pages/products/ProductCardsList.excel.test.jsx[2m > [22m[2mProductCardsList - Excel Export & Import[2m > [22m[2mhandles Excel import failure with error toast
+[22m[39m[ERR-CLI-MWXGJFV4-BES1] {
+  response: { data: { message: [32m'Invalid column format in spreadsheet'[39m } }
+} [90mundefined[39m [90mundefined[39m
+
+[90mstderr[2m | tests/client/pages/products/ProductCardsList.excel.test.jsx[2m > [22m[2mProductCardsList - Excel Export & Import[2m > [22m[2mhandles Excel import failure with error toast
+[22m[39mFailed to send log to server: TypeError: fetch failed
+[90m    at node:internal/deps/undici/undici:15845:13[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+    at sendLogToServer (C:\Users\sriva\easy-khata\client\src\utils\logger.js:21:5) {
+  [cause]: AggregateError: 
+  [90m    at internalConnectMultiple (node:net:1134:18)[39m
+  [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+    code: [32m'ECONNREFUSED'[39m,
+    [errors]: [ [36m[Error][39m, [36m[Error][39m ]
+  }
+}
+
+ [32m✓[39m tests/client/pages/products/ProductCardsList.excel.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 1052[2mms[22m[39m
+   [33m[2m✓[22m[39m ProductCardsList - Excel Export & Import[2m > [22mhandles Excel export successfully [33m 515[2mms[22m[39m
+ [32m✓[39m tests/client/pages/EditCustomer.test.jsx [2m([22m[2m8 tests[22m[2m)[22m[33m 913[2mms[22m[39m
+ [32m✓[39m tests/client/components/Sidebar.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[33m 1179[2mms[22m[39m
+   [33m[2m✓[22m[39m Sidebar Navigation Drawer[2m > [22mrenders admin navigation items, user avatar initials, and Admin badge [33m 806[2mms[22m[39m
+ [32m✓[39m tests/client/components/DashboardFilterBar.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 625[2mms[22m[39m
+ [32m✓[39m tests/client/components/AuditDiffModal.test.jsx [2m([22m[2m8 tests[22m[2m)[22m[33m 720[2mms[22m[39m
+ [32m✓[39m tests/client/pages/MergedOrderView.test.jsx [2m([22m[2m6 tests[22m[2m)[22m[33m 835[2mms[22m[39m
+ [32m✓[39m tests/client/components/BottomNav.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[33m 606[2mms[22m[39m
+   [33m[2m✓[22m[39m BottomNav Component & More Menu[2m > [22mMore menu contains exactly Shop, Shop Report, Reports, Audit Logs, Settings, Install App, Logout, and NO Expenses or Purchase Orders [33m 387[2mms[22m[39m
+ [32m✓[39m tests/client/components/Pagination.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 436[2mms[22m[39m
+[90mstderr[2m | tests/client/components/DashboardPaymentModal.test.jsx[2m > [22m[2mDashboardPaymentModal Component[2m > [22m[2mhandles payment submission failure gracefully with error toast
+[22m[39m[ERR-CLI-MWXGJLPK-3VXV] Failed to record customer payment: Error: Database timeout
+    at [90mC:\Users\sriva\easy-khata-unit-tests\[39mtests\client\components\DashboardPaymentModal.test.jsx:136:57
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:155:11
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:752:26
+    at [90mfile:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1897:20
+    at new Promise (<anonymous>)
+    at runWithTimeout [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1863:10[90m)[39m
+    at runTest [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1574:12[90m)[39m
+[90m    at runNextTicks (node:internal/process/task_queues:64:5)[39m
+[90m    at processTimers (node:internal/timers:538:9)[39m
+    at runSuite [90m(file:///C:/Users/sriva/easy-khata-unit-tests/[39mnode_modules/[4m@vitest/runner[24m/dist/chunk-hooks.js:1729:8[90m)[39m [90mundefined[39m
+
+[90mstderr[2m | tests/client/components/DashboardPaymentModal.test.jsx
+[22m[39mFailed to send log to server: TypeError: fetch failed
+[90m    at node:internal/deps/undici/undici:15845:13[39m
+[90m    at processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+    at sendLogToServer (C:\Users\sriva\easy-khata\client\src\utils\logger.js:21:5) {
+  [cause]: AggregateError: 
+  [90m    at internalConnectMultiple (node:net:1134:18)[39m
+  [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+    code: [32m'ECONNREFUSED'[39m,
+    [errors]: [ [36m[Error][39m, [36m[Error][39m ]
+  }
+}
+
+ [32m✓[39m tests/client/components/DashboardPaymentModal.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 524[2mms[22m[39m
+ [32m✓[39m tests/client/components/SalesDashboard.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[33m 553[2mms[22m[39m
+ [32m✓[39m tests/client/components/DashboardSummary.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 505[2mms[22m[39m
+ [32m✓[39m tests/client/components/Navbar.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[33m 399[2mms[22m[39m
+ [32m✓[39m tests/client/components/InstallPrompt.test.jsx [2m([22m[2m7 tests[22m[2m)[22m[33m 515[2mms[22m[39m
+[2m4:47:03 pm[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [33mwarning: [33mDuplicate key "minHeight" in object literal[33m
+39 |            color: 'var(--text-primary, #1e293b)',
+40 |            minHeight: '100vh',
+41 |            minHeight: '100dvh',
+   |            ^
+42 |            display: 'flex',
+43 |            flexDirection: 'column',
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/sriva/easy-khata/client/src/components/common/ErrorBoundary.jsx[39m
+ [32m✓[39m tests/client/hooks/useQueries.test.jsx [2m([22m[2m6 tests[22m[2m)[22m[33m 642[2mms[22m[39m
+ [32m✓[39m tests/client/components/ErrorBoundary.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[33m 339[2mms[22m[39m
+ [32m✓[39m tests/client/context/AuthContext.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[33m 537[2mms[22m[39m
+ [32m✓[39m tests/client/smoke.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[33m 364[2mms[22m[39m
+   [33m[2m✓[22m[39m Client Smoke Tests[2m > [22m(3) Render hook-using components from app to prove single React instance [33m 305[2mms[22m[39m
+[90mstderr[2m | tests/client/context/ToastContext.test.jsx[2m > [22m[2mToastContext & ToastProvider[2m > [22m[2mrenders toasts when success, error, warning, and info are triggered
+[22m[39mAn update to ToastProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ToastProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ToastProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to ToastProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstderr[2m | tests/client/context/ToastContext.test.jsx[2m > [22m[2mToastContext & ToastProvider[2m > [22m[2mallows manual dismissal of toast by clicking close button
+[22m[39mAn update to ToastProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+ [32m✓[39m tests/client/context/ToastContext.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[33m 307[2mms[22m[39m
+ [32m✓[39m tests/client/components/ErrorPopup.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[33m 389[2mms[22m[39m
+ [32m✓[39m tests/client/components/LanguageSwitcher.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[33m 317[2mms[22m[39m
+ [32m✓[39m tests/client/components/LoadingSpinner.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[32m 109[2mms[22m[39m
+ [32m✓[39m tests/client/components/DueCustomersList.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[32m 179[2mms[22m[39m
+ [32m✓[39m tests/client/routes/PublicRoutes.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[32m 133[2mms[22m[39m
+ [32m✓[39m tests/client/components/MainLayout.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[32m 136[2mms[22m[39m
+[90mstdout[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandles beforeinstallprompt event and shows prompt after timeout
+[22m[39mPWA: beforeinstallprompt event captured [90mundefined[39m
+
+[90mstdout[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandleDismiss hides prompt and writes dismissed-until timestamp to localStorage
+[22m[39mPWA: Prompt dismissed for 2 hours [90mundefined[39m
+
+[90mstdout[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandleInstall executes browser prompt and updates state when accepted
+[22m[39mPWA: beforeinstallprompt event captured [90mundefined[39m
+PWA: Triggering browser install prompt [90mundefined[39m
+
+[90mstderr[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandleInstall executes browser prompt and updates state when accepted
+[22m[39mAn update to InstallPromptProvider inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+[90mstdout[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandleInstall executes browser prompt and updates state when accepted
+[22m[39mPWA: User choice outcome - accepted [90mundefined[39m
+PWA: Installation accepted [90mundefined[39m
+
+[90mstdout[2m | tests/client/context/InstallPromptContext.test.jsx[2m > [22m[2mInstallPromptContext & InstallPromptProvider[2m > [22m[2mhandles appinstalled event by marking app as installed
+[22m[39mPWA: App was successfully installed [90mundefined[39m
+
+ [32m✓[39m tests/client/context/InstallPromptContext.test.jsx [2m([22m[2m5 tests[22m[2m)[22m[32m 179[2mms[22m[39m
+ [32m✓[39m tests/client/routes/RoleRoutes.test.jsx [2m([22m[2m4 tests[22m[2m)[22m[32m 144[2mms[22m[39m
+ [32m✓[39m tests/client/pages/Dashboard.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[32m 111[2mms[22m[39m
+ [32m✓[39m tests/client/routes/PrivateRoutes.test.jsx [2m([22m[2m3 tests[22m[2m)[22m[32m 111[2mms[22m[39m
+ [32m✓[39m tests/client/context/ThemeContext.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[32m 86[2mms[22m[39m
+ [32m✓[39m tests/client/routes/AppRoutes.test.jsx [2m([22m[2m2 tests[22m[2m)[22m[32m 124[2mms[22m[39m
+ [32m✓[39m tests/client/utils/mergedOrderExport.test.js [2m([22m[2m9 tests[22m[2m)[22m[32m 67[2mms[22m[39m
+ [32m✓[39m tests/client/hooks/usePagination.test.js [2m([22m[2m4 tests[22m[2m)[22m[32m 80[2mms[22m[39m
+ [32m✓[39m tests/client/utils/helpers.test.js [2m([22m[2m23 tests[22m[2m)[22m[32m 56[2mms[22m[39m
+ [32m✓[39m tests/client/utils/customerSearch.test.js [2m([22m[2m4 tests[22m[2m)[22m[32m 34[2mms[22m[39m
+ [32m✓[39m tests/client/utils/contactsPicker.test.js [2m([22m[2m12 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m tests/client/i18n/i18n.test.js [2m([22m[2m4 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m tests/client/api/client.test.js [2m([22m[2m8 tests[22m[2m)[22m[32m 38[2mms[22m[39m
+ [32m✓[39m tests/client/utils/phoneUtils.test.js [2m([22m[2m14 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m tests/client/utils/discountsHelper.test.js [2m([22m[2m4 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m tests/client/utils/auditHelpers.test.js [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m tests/client/untestedBaseline.test.jsx [2m([22m[2m1 test[22m[2m)[22m[32m 2[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m72 passed[39m[22m[90m (72)[39m
+[2m      Tests [22m [1m[32m520 passed[39m[22m[90m (520)[39m
+[2m   Start at [22m 16:45:55
+[2m   Duration [22m 88.33s[2m (transform 6.19s, setup 60.88s, collect 94.87s, tests 102.07s, environment 259.21s, prepare 29.35s)[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   90.01 |       72 |   71.93 |   90.01 |                   
+ src               |   20.83 |      100 |       0 |   20.83 |                   
+  App.jsx          |   20.83 |      100 |       0 |   20.83 | 6-26              
+ src/api           |   77.68 |       57 |   91.37 |   77.68 |                   
+  client.js        |   76.01 |    52.87 |   88.37 |   76.01 | ...00-501,512-513 
+  config.js        |   83.95 |       75 |     100 |   83.95 | 4-8,16-17,19-24   
+  queryClient.js   |     100 |      100 |     100 |     100 |                   
+ ...mponents/audit |   90.42 |    86.84 |   76.92 |   90.42 |                   
+  ...DiffModal.jsx |   90.42 |    86.84 |   76.92 |   90.42 | ...03-110,297-301 
+ ...ponents/common |   92.63 |     83.8 |      70 |   92.63 |                   
+  ...rBoundary.jsx |   94.59 |    84.61 |   66.66 |   94.59 | ...09-111,128-130 
+  ErrorPopup.jsx   |   88.79 |    68.96 |     100 |   88.79 | 45-53,63-64,66-67 
+  ...allPrompt.jsx |   87.27 |    92.85 |   58.33 |   87.27 | 33-42,75-86       
+  ...eSwitcher.jsx |     100 |    83.33 |     100 |     100 | 16,35             
+  ...ngSpinner.jsx |     100 |      100 |     100 |     100 |                   
+  Pagination.jsx   |   96.21 |    91.66 |   55.55 |   96.21 | 51-52,54-56       
+ ...ents/customers |   96.65 |    66.66 |      60 |   96.65 |                   
+  ...oiceModal.jsx |   96.65 |    66.66 |      60 |   96.65 | ...40-142,144-146 
+ ...ents/dashboard |   78.83 |    71.31 |   38.57 |   78.83 |                   
+  ...Dashboard.jsx |   85.77 |    74.74 |      25 |   85.77 | ...06,328,341-342 
+  ...FilterBar.jsx |      88 |    81.48 |   71.42 |      88 | 17,77-83,98-101   
+  ...mentModal.jsx |   92.22 |     63.1 |      75 |   92.22 | ...24,349,367-369 
+  ...omersList.jsx |    39.3 |    73.33 |   11.11 |    39.3 | ...88-350,357-359 
+  ...Dashboard.jsx |   84.46 |    72.38 |      35 |   84.46 | ...33,344-349,485 
+  StatCard.jsx     |     100 |    83.33 |     100 |     100 | 21                
+  StatsGrid.jsx    |     100 |    66.66 |     100 |     100 | 13                
+ ...ponents/layout |   91.01 |    81.57 |      64 |   91.01 |                   
+  BottomNav.jsx    |   90.38 |    79.16 |   46.15 |   90.38 | ...26-228,308-312 
+  MainLayout.jsx   |   83.01 |    83.33 |     100 |   83.01 | 12-13,23-29       
+  Navbar.jsx       |     100 |     90.9 |     100 |     100 | 21                
+  Sidebar.jsx      |   91.15 |    81.39 |   66.66 |   91.15 | ...-58,83,110,156 
+ src/constants     |     100 |      100 |     100 |     100 |                   
+  menuConfig.js    |     100 |      100 |     100 |     100 |                   
+ src/context       |   93.53 |    86.07 |      65 |   93.53 |                   
+  AuthContext.jsx  |   93.93 |       80 |    62.5 |   93.93 | 27,58-60,92-93    
+  ...ptContext.jsx |   91.42 |       65 |   63.63 |   91.42 | ...0-81,94-96,114 
+  ThemeContext.jsx |     100 |      100 |      50 |     100 |                   
+  ToastContext.jsx |   94.18 |      100 |   70.58 |   94.18 | 37-44,47-48       
+ src/hooks         |   58.35 |       92 |   62.26 |   58.35 |                   
+  ...tallPrompt.js |     100 |      100 |     100 |     100 |                   
+  usePagination.js |     100 |    86.66 |      80 |     100 | 20,25             
+  useQueries.js    |   50.14 |    94.28 |   60.41 |   50.14 | ...88-301,321-333 
+ src/i18n          |     100 |      100 |     100 |     100 |                   
+  i18n.js          |     100 |      100 |     100 |     100 |                   
+ src/pages/audit   |   88.54 |    72.04 |   59.25 |   88.54 |                   
+  AuditLogList.jsx |   88.54 |    72.04 |   59.25 |   88.54 | ...36-538,559-561 
+ src/pages/auth    |     100 |    94.73 |     100 |     100 |                   
+  Login.jsx        |     100 |    94.73 |     100 |     100 | 26,81             
+ src/pages/bills   |   87.13 |    65.07 |   83.83 |   87.13 |                   
+  BillDetails.jsx  |   85.53 |     59.1 |   81.48 |   85.53 | ...2175,2573-2574 
+  BillList.jsx     |   94.98 |    82.85 |   88.88 |   94.98 | ...92,314,363-364 
+  CreateBill.jsx   |   86.78 |    67.95 |      86 |   86.78 | ...1867,1939-1943 
+  EditBill.jsx     |   87.11 |    63.32 |   82.22 |   87.11 | ...1746,1945-1949 
+ ...ages/customers |   91.71 |    68.73 |   67.74 |   91.71 |                   
+  ...eCustomer.jsx |   96.89 |    84.37 |     100 |   96.89 | 23-26,87,143      
+  ...erDetails.jsx |   87.97 |     57.6 |   61.29 |   87.97 | ...70-872,883-885 
+  CustomerList.jsx |   91.33 |       75 |   61.53 |   91.33 | ...01-403,412-415 
+  EditCustomer.jsx |   98.13 |    82.22 |     100 |   98.13 | 26-27,107,170     
+  ...OrderView.jsx |   94.32 |    74.32 |      70 |   94.32 | ...11-319,322-331 
+ ...ages/dashboard |     100 |      100 |     100 |     100 |                   
+  Dashboard.jsx    |     100 |      100 |     100 |     100 |                   
+ ...pages/products |   95.01 |    72.61 |   78.84 |   95.01 |                   
+  ...CardsList.jsx |   95.01 |    72.61 |   78.84 |   95.01 | ...1494-1497,1523 
+ src/pages/reports |   96.09 |    63.31 |      45 |   96.09 |                   
+  ...nueReport.jsx |   95.62 |    56.19 |   34.48 |   95.62 | ...79,487,507,551 
+  ...sonReport.jsx |   96.78 |       75 |   72.72 |   96.78 | ...14-317,441-444 
+ ...pages/settings |   96.83 |    63.93 |   64.28 |   96.83 |                   
+  Settings.jsx     |   96.83 |    63.93 |   64.28 |   96.83 | ...52-157,178-180 
+ src/pages/users   |   97.31 |    80.44 |   78.64 |   97.31 |                   
+  ...uctsModal.jsx |   96.84 |    79.06 |      80 |   96.84 | ...23-324,406-431 
+  ...uctsModal.jsx |   96.56 |    76.47 |   74.07 |   96.56 | ...79-280,357-382 
+  UserList.jsx     |   98.88 |    85.22 |   80.43 |   98.88 | ...-348,1022-1024 
+ src/routes        |     100 |    95.45 |     100 |     100 |                   
+  AppRoutes.jsx    |     100 |      100 |     100 |     100 |                   
+  ...ateRoutes.jsx |     100 |      100 |     100 |     100 |                   
+  PublicRoutes.jsx |     100 |    88.88 |     100 |     100 | 14                
+  RoleRoutes.jsx   |     100 |      100 |     100 |     100 |                   
+ src/services      |   79.84 |    53.44 |   57.14 |   79.84 |                   
+  ...actService.js |    75.7 |    67.74 |      50 |    75.7 | ...18-127,167-172 
+  ...rchService.js |    83.5 |    37.03 |   66.66 |    83.5 | ...58-159,171-172 
+ src/utils         |   94.94 |    79.11 |   93.61 |   94.94 |                   
+  auditHelpers.js  |   96.66 |    91.52 |     100 |   96.66 | 204-210           
+  ...actsPicker.js |   79.22 |    71.42 |      80 |   79.22 | ...77-179,204-207 
+  ...omerSearch.js |     100 |     73.8 |     100 |     100 | ...24,35,39-40,42 
+  ...untsHelper.js |     100 |    91.66 |     100 |     100 | 36                
+  helpers.js       |      95 |    88.23 |   94.44 |      95 | ...08,142,179-180 
+  logger.js        |      94 |    54.54 |   83.33 |      94 | 8-9,42            
+  ...rderExport.js |   98.03 |    72.85 |     100 |   98.03 | 201-208,235-241   
+  phoneUtils.js    |   95.42 |    87.87 |     100 |   95.42 | ...53-155,157-159 
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 90.01% ( 20433/22699 )
+Branches     : 72% ( 3429/4762 )
+Functions    : 71.93% ( 605/841 )
+Lines        : 90.01% ( 20433/22699 )
+================================================================================

@@ -1,0 +1,540 @@
+(node:12916) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7640) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS tests/server/controllers/userController.test.js (13.744 s)
+  userController Unit Tests
+    getAll
+      √ returns all users with computed bill, customer, revenue, and collection metrics (2271 ms)
+    getById
+      √ returns 404 if user not found (24 ms)
+      √ returns user details and customer/revenue metrics (167 ms)
+    createSalesperson
+      √ validates required name, phone, and OTP minimum length (10 ms)
+      √ rejects creation if user already exists with phone or email (161 ms)
+      √ creates new user successfully with role and 2-letter referenceNumber (158 ms)
+      √ auto-generates 2-alphabet referenceNumber when omitted or invalid format (142 ms)
+    deleteSalesperson
+      √ returns 404 if user not found (11 ms)
+      √ deletes salesperson account and returns success message (157 ms)
+    getBills
+      √ fetches all bills created by user sorted by createdAt descending (137 ms)
+    updateSalesperson
+      √ returns 404 if user not found (11 ms)
+      √ updates name, role, phone, and referenceNumber (156 ms)
+    assignedProducts & bulkAssignProducts
+      √ getAssignedProducts returns assigned products array and ids (151 ms)
+      √ updateAssignedProducts validates array and saves assignments (140 ms)
+      √ bulkAssignProducts adds or replaces products across multiple shops (272 ms)
+    getLoginHistory
+      √ retrieves last 15 login history entries for user (130 ms)
+    toggleStatus
+      √ returns 404 if user not found (7 ms)
+      √ toggles user active status from true to false and false to true (187 ms)
+    getCustomers
+      √ fetches unique customers and their outstanding dues for a salesperson (188 ms)
+
+(node:12916) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(node:6232) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:42692) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37948) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27756) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12916) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+PASS tests/server/routes/productRoutes.test.js (17.496 s)
+  Product Routes (/api/products)
+    √ GET /api/products: returns products for authenticated users (910 ms)
+    √ POST /api/products: returns 403 for salesperson (603 ms)
+    √ POST /api/products: creates product with optional variants for admin (462 ms)
+    √ POST /api/products: returns 400 when product name is duplicate for same user (448 ms)
+    √ DELETE /api/products/:id: deletes product for admin (424 ms)
+
+PASS tests/server/routes/customerRoutes.test.js (17.633 s)
+  Customer Routes (/api/customers)
+    √ GET /api/customers: returns list of customers (857 ms)
+    √ POST /api/customers: creates customer or returns 400 when missing fields (605 ms)
+    √ GET /api/customers/search/phone: searches customers by phone query (470 ms)
+    √ GET /api/customers/:id/bills: returns customer ledger and orders (473 ms)
+    √ DELETE /api/customers/:id: salesperson gets 403, admin can delete customer (455 ms)
+
+PASS tests/server/routes/reportRoutes.test.js (18.088 s)
+  Report Routes (/api/reports)
+    √ GET /api/reports/revenue: returns 403 for salesperson (903 ms)
+    √ GET /api/reports/revenue: returns revenue summary for admin and confirms date boundary (690 ms)
+    √ GET /api/reports/revenue: CONFIRM custom startDate/endDate are ignored by reportController (427 ms)
+    √ GET /api/reports/revenue: // CONFIRM custom date range with endDate 2026-10-31 excludes bill dated 31/10 at 15:00 (448 ms)
+    √ GET /api/reports/salesperson: salesperson sees own performance (430 ms)
+    √ GET /api/reports/outstanding: returns aging and unpaid bill totals (422 ms)
+
+(node:7640) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+PASS tests/server/routes/billRoutes.test.js (19.498 s)
+  Bill Routes (/api/bills)
+    √ GET /api/bills: returns 401 when unauthenticated (895 ms)
+    √ GET /api/bills: returns 200 and list of bills (616 ms)
+    √ GET /api/bills/:id: returns 404 for unknown id (449 ms)
+    √ POST /api/bills: returns 400 when required fields are missing (498 ms)
+    √ POST /api/bills: creates a bill, deducts product stock, and returns 201 (467 ms)
+    √ POST /api/bills/:id/payments: adds payment to bill and updates status (510 ms)
+    √ DELETE /api/bills/:id: salesperson gets 403, admin deletes bill (489 ms)
+    √ GET /api/bills/next-number: generates sequential next bill number (448 ms)
+
+PASS tests/server/controllers/customerController.test.js (20.75 s)
+  customerController Unit Tests
+    getAll
+      √ returns all customers with metadata for admin (2345 ms)
+      √ scopes customers for salesperson role (302 ms)
+      √ handles errors with 500 status (272 ms)
+    getById
+      √ returns 404 if customer not found (270 ms)
+      √ returns customer by ID with bills metadata (262 ms)
+      √ falls back to local bill for legacy numeric customer ID (298 ms)
+    create
+      √ returns 400 when name or phone missing (258 ms)
+      √ returns 400 when customer with same phone already exists (297 ms)
+      √ creates customer successfully, syncs with Odoo, and logs audit (415 ms)
+      √ handles Odoo failure gracefully and still creates customer (510 ms)
+    update
+      √ returns 400 when name or phone missing (441 ms)
+      √ returns 404 when customer not found (461 ms)
+      √ updates customer and updates matching bills, syncs with Odoo editPartner, and logs audit (641 ms)
+    delete
+      √ returns 400 when customer has existing bills (536 ms)
+      √ returns 404 when customer not found (450 ms)
+      √ deletes customer without bills and logs CRITICAL audit (508 ms)
+    getBills
+      √ fetches all bills for customer (445 ms)
+    searchByPhone
+      √ returns 400 when phone parameter is missing (393 ms)
+      √ searches customers by partial phone or name (409 ms)
+    getByPhone
+      √ returns 400 if phone param missing (418 ms)
+      √ returns customer by exact phone match (451 ms)
+      √ returns 404 if not found in DB, bills, or Odoo (428 ms)
+      √ getByPhone: falls back to local bills when not in Customer collection (423 ms)
+      √ getByPhone: auto-creates customer when found in Odoo (414 ms)
+    Additional Branch & Error Paths
+      √ handles 500 in getById, create, update, delete, getBills, searchByPhone, and getByPhone (430 ms)
+      √ create: resolves address from object format and fallback to 'Local' (409 ms)
+
+PASS tests/server/controllers/productController.test.js (23.348 s)
+  productController Unit Tests
+    getAll
+      √ returns all products sorted alphabetically for admin (2277 ms)
+      √ filters products assigned to salesperson for salesperson role (309 ms)
+      √ filters products by admin shopId query (412 ms)
+      √ handles errors with 500 status (268 ms)
+    create
+      √ returns 400 when product name is missing or empty (255 ms)
+      √ returns 400 when invalid image format is passed (287 ms)
+      √ returns 400 when duplicate product name exists in creator catalog (267 ms)
+      √ creates product with variants and logs audit (424 ms)
+    update
+      √ returns 400 when product ID is invalid (405 ms)
+      √ returns 404 when product not found (477 ms)
+      √ returns 403 when salesperson attempts to update product (495 ms)
+      √ updates product, pushes old name to previousNames, updates bills, and logs PRODUCT_PRICE_UPDATE (607 ms)
+    delete
+      √ returns 404 when product not found (476 ms)
+      √ returns 403 when salesperson tries to delete a product not registered by their shop (458 ms)
+      √ deletes product and logs CRITICAL PRODUCT_DELETE audit (520 ms)
+    exportProducts
+      √ exports product catalog to Excel workbook buffer (798 ms)
+    importProducts
+      √ returns 400 when file content is missing (393 ms)
+      √ returns 400 when file content is invalid base64 (423 ms)
+      √ imports Excel file, updates existing product prices and creates new products (558 ms)
+      √ imports Excel with alternate column headers ('Item Name', 'Rate', 'ID') (455 ms)
+      √ handles server error with 500 in importProducts (419 ms)
+    CONFIRM Proof Tests & Branch Error Paths
+      √ // CONFIRM Proof Item 2: BillItemSchema does not define product field, causing product rename Bill.updateMany to fail silently in catch (syncErr) (436 ms)
+      √ // CONFIRM Proof Item 3: Product schema lacks a rate field, causing req.body.rate to be dropped on save and diff.rate to be undefined (542 ms)
+      √ supports valid URL images and base64 data URIs (422 ms)
+      √ returns 400 when duplicate key error code 11000 occurs on create (404 ms)
+      √ returns 400 when duplicate key error code 11000 occurs on update (395 ms)
+      √ returns 400 when updating with duplicate product name (420 ms)
+      √ returns 400 when updating with invalid image format (405 ms)
+      √ handles errors with 500 status on update and delete (429 ms)
+      √ handles errors with 500 status on exportProducts (440 ms)
+
+(node:27756) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+PASS tests/server/app.test.js (6.582 s)
+  App Server Core (/app.js)
+    Root & System Endpoints
+      √ GET / returns 'Billing API Running' (225 ms)
+      √ GET /api/health returns status 200 and OK without requiring DB readyState (82 ms)
+      √ GET /api/version returns version and name (45 ms)
+    CORS Handling
+      √ allows localhost origins (35 ms)
+    Error Interceptor & Error IDs
+      √ attaches X-Error-Id header and errorId in response for 4xx errors (27 ms)
+    Database Disconnected Middleware
+      √ returns 503 when database is disconnected and reconnect fails (26 ms)
+
+(node:42692) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+PASS tests/server/controllers/auditLogController.test.js (5.728 s)
+  auditLogController Unit Tests
+    getAuditLogs
+      √ returns paginated logs with multi-filters (operationType, action aliases, category, severity, date range) (144 ms)
+      √ handles errors gracefully with 500 status (8 ms)
+    getAuditLogStats
+      √ computes KPI metrics: totalToday, totalDeletions, totalEdits, totalCreates, criticalEvents, byCategory (133 ms)
+    exportAuditLogs
+      √ generates and sends an XLSX file buffer with appropriate headers (108 ms)
+
+PASS tests/server/routes/multiTenantPartnerRoutes.test.js (7.461 s)
+  Multi-Tenant Partner Routes (/api/multi_tenant/partner)
+    API Key Authentication
+      √ rejects request missing X-API-KEY header with 403 (58 ms)
+      √ rejects request with invalid X-API-KEY with 403 (26 ms)
+    POST /create and /add
+      √ returns 400 when mandatory fields are missing (82 ms)
+      √ returns 502 when Odoo fails to create partner (12 ms)
+      √ creates partner in Odoo and syncs to local MongoDB Customer collection (53 ms)
+      √ updates existing customer when phone already in MongoDB (30 ms)
+    POST /edit and PUT /edit
+      √ returns 400 when partner ID is missing (10 ms)
+      √ returns 400 when attempting to modify shop_id (11 ms)
+      √ updates partner and syncs to local MongoDB Customer (29 ms)
+    GET and POST /search
+      √ forwards query and returns partner results (12 ms)
+    GET /get_partner_by_phone
+      √ returns 400 if phone query is missing (10 ms)
+      √ returns 404 if partner not found (9 ms)
+      √ returns 200 with partner data (9 ms)
+    GET /get_partner_by_id
+      √ returns 400 if id query is missing (9 ms)
+      √ returns 404 if partner not found (9 ms)
+      √ returns 200 with partner data (9 ms)
+    GET /all
+      √ returns list of partners from Odoo (10 ms)
+
+(node:37948) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(node:37948) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+PASS tests/server/controllers/authController.test.js (9.598 s)
+  authController Unit Tests
+    login
+      √ returns 400 if phone/email or OTP/password is missing (76 ms)
+      √ returns 401 if user is not found by phone or email (72 ms)
+      √ returns 401 if password does not match (467 ms)
+      √ logs in successfully with phone, creates LoginHistory, and returns token and user info (484 ms)
+      √ supports login with email 'admin@flty.com' or username 'admin' (473 ms)
+      √ supports login for finance_admin role with 10-digit formatted phone (421 ms)
+    verify
+      √ returns current authenticated user profile (10 ms)
+      √ handles errors gracefully with 500 (9 ms)
+    updateProfile
+      √ updates name and phone of current user (233 ms)
+      √ returns 404 if user not found in database (13 ms)
+    changePassword
+      √ validates required current and new secrets and minimum length of 6 (10 ms)
+      √ validates current secret match (520 ms)
+      √ updates password successfully when current secret matches (888 ms)
+    logout
+      √ updates LoginHistory record when loginHistoryId is provided (217 ms)
+      √ updates most recent active LoginHistory when req.user is set (199 ms)
+
+PASS tests/server/routes/logRoutes.test.js (6.89 s)
+  Log Routes (/api/logs)
+    √ POST /api/logs/client logs error message with generated errorId (89 ms)
+    √ POST /api/logs/client logs warning message with custom errorId (15 ms)
+    √ POST /api/logs/client logs info message for default/info types (39 ms)
+
+PASS tests/server/auth/auth.test.js (5.626 s)
+  Auth & RBAC Middleware
+    auth middleware
+      √ rejects missing Authorization header with 401 (19 ms)
+      √ rejects token without Bearer prefix with 401 (9 ms)
+      √ rejects expired token with 401 (13 ms)
+      √ rejects tampered token signature with 401 (4 ms)
+      √ rejects deactivated user with 401 (4 ms)
+      √ passes valid token and attaches user to req (4 ms)
+    checkRole middleware
+      √ allows user with matching role (3 ms)
+      √ forbids user with unpermitted role with 403 (3 ms)
+      √ forbids unauthenticated request without req.user with 403 (3 ms)
+
+(node:27756) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+  console.log
+    Creating Admin user with OTP 123456...
+
+      at log (../easy-khata/server/src/utils/seeder.js:35:13)
+
+  console.log
+    Admin user created successfully with OTP 123456.
+
+      at log (../easy-khata/server/src/utils/seeder.js:44:13)
+
+  console.log
+    Admin user OTP updated to 123456 and phone updated.
+
+      at log (../easy-khata/server/src/utils/seeder.js:28:17)
+
+  console.log
+    Admin user already exists with OTP 123456.
+
+      at log (../easy-khata/server/src/utils/seeder.js:30:17)
+
+PASS tests/server/utils/migrateShopReferenceNumbers.test.js (6.401 s)
+  Shop Reference Numbers Migration (@server/utils/migrateShopReferenceNumbers.js)
+    indexToTwoLetterCode
+      √ converts integer indices into 2-letter alphabetic codes (AA to ZZ) (42 ms)
+    migrateShopReferenceNumbers
+      √ skips migration when no salesperson shops exist (261 ms)
+      √ skips migration when all shops already have unique 2-alphabet reference numbers (393 ms)
+      √ reassigns 2-letter codes sequentially and updates linked customers' shop_id (437 ms)
+      √ handles errors gracefully and logs without throwing (9 ms)
+
+(node:42692) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+PASS tests/server/utils/seeder.test.js (5.902 s)
+  seeder utility (seedDataIfNeeded)
+    √ creates new Admin user with default credentials when no admin exists (190 ms)
+    √ updates existing admin OTP and phone if they differ from defaults (17 ms)
+    √ leaves existing admin untouched when password and phone are already correct (32 ms)
+    √ handles errors during seeding gracefully without throwing (11 ms)
+
+PASS tests/server/db.test.js (5.822 s)
+  Database Connection Module (@server/db.js)
+    √ connectDB: connects to MongoDB and runs seeders and migrations (89 ms)
+    √ connectDB: in local environment when primary connection fails, launches MongoMemoryServer (22 ms)
+    √ connectDB: in production environment when connection fails, throws error (42 ms)
+
+(node:12916) [MONGOOSE] Warning: mongoose: Duplicate schema index on {"phone":1} for model "Customer". This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+PASS tests/server/models/customer.test.js (5.159 s)
+  Customer Model Validation
+    √ creates valid customer with default country India (62 ms)
+    √ validation fails when required fields are missing (13 ms)
+    √ trims whitespace from name, phone, address, and notes (16 ms)
+    Indian Mobile Phone Number Validator
+      √ accepts valid 10-digit mobile starting with 6, 7, 8, 9 (13 ms)
+      √ accepts valid numbers with +91/91 country code or leading 0 (19 ms)
+      √ rejects numbers starting with 0-5 or invalid digit count (28 ms)
+
+PASS tests/server/models/user.test.js (5.771 s)
+  User Model & Auth Lifecycle
+    √ hashes password on save pre-hook and verifies via comparePassword (675 ms)
+    √ rejects password shorter than 6 characters (6 ms)
+    √ enforces role enum values and defaults to salesperson (5 ms)
+    √ supports assignedVariantKeys array and referenceNumber (8 ms)
+
+PASS tests/server/smoke.test.js (5.669 s)
+  Server Smoke Tests
+    √ (1) Shared single Mongoose, JWT, and bcrypt instances (50 ms)
+    √ (b) Import Bill model and run validate() without database (34 ms)
+    √ (c) Winston mock works and no log files are created (25 ms)
+    √ (d) Auth middleware works with dummy JWT_SECRET (40 ms)
+
+PASS tests/server/utils/errorHelper.test.js (5.521 s)
+  Error Helper Utility
+    √ generates error IDs matching pattern ERR-<base36>-<hex> (5 ms)
+    √ generates distinct and unique IDs across successive calls (1 ms)
+
+PASS tests/server/middleware/auditMiddleware.test.js (5.306 s)
+  Audit Middleware
+    √ skips non-mutating HTTP methods (GET, HEAD, OPTIONS) (5 ms)
+    √ skips noise endpoints (/api/logs, /api/health) (1 ms)
+    √ hooks res.on('finish') for mutating requests and calls logAudit with correct categorization (5 ms)
+    √ handles error in logAudit gracefully without throwing (2 ms)
+
+PASS tests/server/utils/auditLogger.test.js (5.543 s)
+  auditLogger utility
+    sanitizeData
+      √ returns primitives as-is (5 ms)
+      √ redacts sensitive fields recursively (2 ms)
+      √ sanitizes arrays of objects and preserves Date instances (1 ms)
+    computeDiff
+      √ returns null if before or after is missing (1 ms)
+      √ returns null if no non-ignored fields differ (1 ms)
+      √ computes field differences and handles mongoose toObject() (3 ms)
+      √ computes date differences correctly (1 ms)
+    extractClientInfo
+      √ returns empty strings when req is null (6 ms)
+      √ extracts ipAddress from x-forwarded-for header (1 ms)
+      √ falls back to remoteAddress or ip (1 ms)
+    logAudit
+      √ creates audit record resolving actor from req.user (6 ms)
+      √ escalates DELETE operation with INFO severity to CRITICAL (1 ms)
+      √ catches errors silently and calls logger.error without throwing (3 ms)
+
+PASS tests/server/utils/odooApiClient.test.js (5.337 s)
+  Odoo API Client
+    √ createPartner: posts partner payload and returns response (8 ms)
+    √ editPartner: sends update payload with id (2 ms)
+    √ handles HTTP 4xx / 5xx error responses properly (41 ms)
+    √ handles network timeout / connection errors gracefully (14 ms)
+    √ getPartnerByPhone: returns null when 404 (not found) (2 ms)
+    √ searchPartners: returns empty array when 404 (1 ms)
+    √ getPartnerById: returns partner on 200 and null on 404 (2 ms)
+    √ getAllPartners: returns partner list on 200 and throws on error (3 ms)
+    √ sends Cookie and fallback API key when configured (1 ms)
+
+PASS tests/server/models/bill.test.js (5.552 s)
+  Bill Model & Calculations
+    √ calculates line totals, discounts, totalAmount, paidAmount, and dueAmount (51 ms)
+    √ status transition: full payment sets status to 'Completed' (11 ms)
+    √ status transition: 100% discount results in zero due and 'Completed' (11 ms)
+    √ overpayment: dueAmount clamped to 0 and status is 'Completed' (11 ms)
+    √ status preservation: 'Draft' and 'Cancelled' preserve status regardless of payments (12 ms)
+    √ supports orderNo, variantName, productId, and variantId on bill and items (11 ms)
+    √ rejects negative rate, negative quantity, or missing required fields (11 ms)
+
+PASS tests/server/utils/syncLegacyCustomers.test.js
+  syncLegacyCustomers utility
+    √ syncs legacy customer records from bills and creates new customers (6 ms)
+    √ handles bills with missing customer info gracefully
+    √ catches errors and logs them without crashing (1 ms)
+
+PASS tests/server/controllers/billController.test.js (26.235 s)
+  billController Unit Tests
+    getAll
+      √ returns all bills for admin user (663 ms)
+      √ filters bills by salesperson for salesperson role (644 ms)
+      √ handles deleted customer gracefully with 'Deleted Customer' fallback (416 ms)
+      √ returns 500 when Bill.find throws error (405 ms)
+    getById
+      √ returns 404 when bill does not exist (410 ms)
+      √ returns 403 when salesperson tries to access another salesperson's bill (654 ms)
+      √ returns mapped bill for authorized user (471 ms)
+    getNextBillNumber
+      √ returns FLTY000001 when no bills exist for admin (460 ms)
+      √ increments max existing number for admin (487 ms)
+      √ uses shop 2-letter referenceNumber prefix for salesperson (664 ms)
+    create
+      √ returns 400 when customerId or items missing (447 ms)
+      √ returns 404 when customer cannot be found (469 ms)
+      √ returns 400 if selected salesperson does not exist (admin creating for salesperson) (423 ms)
+      √ returns 400 if shop has no assigned products (579 ms)
+      √ returns 400 if shop orders product not assigned to it (410 ms)
+      √ creates bill successfully and logs audit event (512 ms)
+      √ falls back to existing bill customer when customerId is legacy (451 ms)
+    update
+      √ returns 404 when bill does not exist (409 ms)
+      √ returns 403 when salesperson updates another salesperson's bill (620 ms)
+      √ returns 400 when updating to an already existing billNumber (476 ms)
+      √ returns 400 when invalid status is provided (408 ms)
+      √ returns 403 when salesperson tries to change bill salesperson (439 ms)
+      √ updates bill successfully, transitions status to Cancelled and logs ORDER_CANCEL audit (535 ms)
+    delete
+      √ returns 404 when bill not found (419 ms)
+      √ deletes bill and logs CRITICAL ORDER_DELETE audit (539 ms)
+    addPayment
+      √ returns 404 when bill not found (447 ms)
+      √ returns 400 when order is in Completed status (431 ms)
+      √ returns 400 when payment amount exceeds dueAmount (444 ms)
+      √ adds payment successfully, updates bill status and logs PAYMENT_CREATE audit (459 ms)
+    deletePayment
+      √ returns 404 when paymentId does not exist on bill (396 ms)
+      √ deletes payment successfully and recalculates bill amounts (463 ms)
+    recordCustomerPayment
+      √ returns 400 when amount is invalid or <= 0 (376 ms)
+      √ returns 400 when both customerId and customerPhone are missing (377 ms)
+      √ returns 400 when no unpaid or due orders exist for customer (446 ms)
+      √ returns 400 when payment exceeds total outstanding due (524 ms)
+      √ allocates lump sum via FIFO across multiple due orders (469 ms)
+      √ supports manual allocations across specific orders (490 ms)
+      √ returns 400 when manual allocation amount exceeds bill dueAmount (447 ms)
+      √ returns 400 when sum of allocations does not match total payment amount (428 ms)
+      √ handles errors with 500 status in recordCustomerPayment (402 ms)
+    Additional Error Paths & Branch Coverage
+      √ handles 500 in getById, getNextBillNumber, create, update, and delete (406 ms)
+      √ update: allows admin to update customer, items, and salespersonId (441 ms)
+      √ deletePayment: returns 400 when order is Cancelled (312 ms)
+      √ deletePayment: returns 403 when salesperson is not the bill's salesperson (335 ms)
+
+PASS tests/server/utils/migrations.test.js
+  Server Database Migration Scripts
+    cleanUnwantedBillFields
+      √ successfully unsets unwanted fields and logs count (3 ms)
+      √ catches and logs errors without throwing (1 ms)
+    migrateProductIndexes
+      √ drops global unique name_1 index if present and syncs indexes
+      √ does not drop index if global unique name_1 is not present (1 ms)
+      √ ignores NamespaceNotFound or code 26 errors
+      √ logs unexpected errors (1 ms)
+    migrateUserIndexes
+      √ drops obsolete email_1 index and syncs indexes
+      √ does not drop email index if partialFilterExpression is present (1 ms)
+      √ handles errors gracefully
+    migrateProductsToGst
+      √ updates non-GST products to GST and logs count (1 ms)
+      √ handles case where 0 products needed updating
+      √ catches and logs errors without throwing (1 ms)
+    migrateItemDiscounts
+      √ skips if no candidate bills found
+      √ backfills discounts using notes ||DISCOUNTS:{...}|| metadata (1 ms)
+      √ proportionally distributes discount if notes does not have DISCOUNTS token (1 ms)
+      √ skips candidate if some items have discount and others do not (partial data)
+
+PASS tests/server/models/product.test.js
+  Product Model & Variants
+    √ creates valid product without variants (20 ms)
+    √ creates product with trimmed variants (9 ms)
+    √ rejects missing product name or missing createdBy (4 ms)
+    √ rejects empty variant name (3 ms)
+    √ rejects negative stock counts (3 ms)
+
+---------------------------------|---------|----------|---------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+File                             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                                                                                                                                                                                                               
+---------------------------------|---------|----------|---------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+All files                        |   88.94 |    67.34 |     100 |   88.94 |                                                                                                                                                                                                                                 
+ src                             |   88.49 |    72.97 |     100 |   88.49 |                                                                                                                                                                                                                                 
+  app.js                         |   85.62 |    71.42 |     100 |   85.62 | 33,37-38,79-80,134-150                                                                                                                                                                                                          
+  db.js                          |   94.52 |    77.77 |     100 |   94.52 | 18,63-65                                                                                                                                                                                                                        
+ src/controllers                 |    86.8 |    62.93 |     100 |    86.8 |                                                                                                                                                                                                                                 
+  auditLogController.js          |    82.8 |    62.26 |     100 |    82.8 | 35,47-48,63-64,161-163,176-193,198-209,212-219,282-284                                                                                                                                                                          
+  authController.js              |   95.97 |    68.18 |     100 |   95.97 | 95-96,136-138,220-222,278-280,345-347                                                                                                                                                                                           
+  billController.js              |   93.73 |    62.81 |     100 |   93.73 | 208,250-252,300,312-313,342-346,386-390,410-411,413-414,422-423,552-553,571-575,578-579,596-599,604,609-611,615-618,629-630,632-633,641-642,665-666,687-688,739-742,831-832,836-837,903-905,917-918,990-992,1025-1026,1035-1036 
+  customerController.js          |   77.57 |    60.15 |     100 |   77.57 | 12-13,15-16,19-20,24-26,28-29,34-38,86-135,172-173,266-273,354,356-357,360-361,401,476,478-479,482-483,489-490,510-559,619-645,704-705,740,742-743,780,819-831,841,843,845-846,849-874,922,944-945                              
+  productController.js           |   88.05 |    79.84 |     100 |   88.05 | 31-32,66-72,81-100,137-141,176-179,206-207,249-253,291-292,295-304,339-340,349,504,513,541-545,556-560                                                                                                                          
+  reportController.js            |   90.15 |    50.98 |     100 |   90.15 | 13-25,40-42,44-46,87-88,254-256,274-277,285-286,323,355,365-367,383-385                                                                                                                                                         
+  userController.js              |    82.4 |    59.58 |     100 |    82.4 | 27-32,57-59,79-80,84-100,163-165,204-206,228,230-231,234-235,249-250,301-307,354-356,410-412,452-454,470-472,492-519,522-530,537-538,540-544,581-587,605-607,618-619,628-630,649-650,684-686,698-699,701-702,707-708,753-755    
+ src/middleware                  |   86.71 |    82.25 |     100 |   86.71 |                                                                                                                                                                                                                                 
+  auditMiddleware.js             |    81.9 |    77.27 |     100 |    81.9 | 27-28,38-39,54-59,71-74,76-80                                                                                                                                                                                                   
+  auth.js                        |     100 |    94.44 |     100 |     100 | 13                                                                                                                                                                                                                              
+ src/models                      |   98.78 |    77.01 |     100 |   98.78 |                                                                                                                                                                                                                                 
+  AuditLog.js                    |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  Bill.js                        |   97.36 |    74.32 |     100 |   97.36 | 208-209,220,271-272,285-286,330-331                                                                                                                                                                                             
+  Customer.js                    |     100 |    88.88 |     100 |     100 | 17                                                                                                                                                                                                                              
+  LoginHistory.js                |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  Product.js                     |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  User.js                        |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+ src/routes                      |   93.94 |    63.88 |     100 |   93.94 |                                                                                                                                                                                                                                 
+  auditLogRoutes.js              |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  authRoutes.js                  |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  billRoutes.js                  |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  customerRoutes.js              |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  logRoutes.js                   |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  multiTenantPartnerRoutes.js    |   89.03 |     60.6 |     100 |   89.03 | 79-80,84-86,111-113,136-137,141-143,160-162,185-187,207-209,223-225                                                                                                                                                             
+  productRoutes.js               |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  profileRoutes.js               |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  reportRoutes.js                |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  userRoutes.js                  |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+ src/utils                       |    89.7 |    79.76 |     100 |    89.7 |                                                                                                                                                                                                                                 
+  auditLogger.js                 |     100 |    92.39 |     100 |     100 | 49-50,65,78,86,110,112                                                                                                                                                                                                          
+  cleanUnwantedBillFields.js     |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  compressProductImages.js       |   39.13 |       25 |     100 |   39.13 | 32-75,81-92                                                                                                                                                                                                                     
+  errorHelper.js                 |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  logger.js                      |    84.8 |    28.57 |     100 |    84.8 | 13-14,18-19,23-37                                                                                                                                                                                                               
+  migrateItemDiscounts.js        |   92.19 |    57.89 |     100 |   92.19 | 88-89,111-116,138-140                                                                                                                                                                                                           
+  migrateProductIndexes.js       |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  migrateProductsToGst.js        |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  migrateShopReferenceNumbers.js |     100 |    94.44 |     100 |     100 | 27                                                                                                                                                                                                                              
+  migrateUserIndexes.js          |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  odooApiClient.js               |   90.05 |    59.57 |     100 |   90.05 | 88-89,92-94,101-102,108,111-115,129,134-136,150                                                                                                                                                                                 
+  seeder.js                      |     100 |      100 |     100 |     100 |                                                                                                                                                                                                                                 
+  syncLegacyCustomers.js         |     100 |    95.45 |     100 |     100 | 19                                                                                                                                                                                                                              
+---------------------------------|---------|----------|---------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+=============================== Coverage summary ===============================
+Statements   : 88.94% ( 6285/7066 )
+Branches     : 67.34% ( 1099/1632 )
+Functions    : 100% ( 104/104 )
+Lines        : 88.94% ( 6285/7066 )
+================================================================================
+Test Suites: 28 passed, 28 total
+Tests:       282 passed, 282 total
+Snapshots:   0 total
+Time:        42.57 s, estimated 60 s
+Ran all test suites.
